@@ -1,0 +1,14 @@
+#Beats:
+   prot: 端口必填没有默认值
+
+   host: ip地址，默认 0.0.0.0
+
+#Kafka:
+   encoding:编码 默认 utf8
+
+   codec:默认json
+ 
+   topic:必填，map结构，需要说明分区数（{dt_all_test_log: 6}）
+
+   consumerSettings:必填 consumer 连接kafka的属性配置，map结构 {group.id: jlogstashvvvvv,zookeeper.connect: 127.0.0.1:2181,auto.commit.interval.ms:"1000",auto.offset.reset: smallest}
+
