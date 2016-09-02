@@ -21,5 +21,12 @@
 
   codec:默认json
 
+  receiveBufferSize:接收缓存区大小 默认值20M
+
+  delimiter:数据的分隔符 默认是根据系统的换行分隔符
+
+#Stdin:
+
+
 
 
