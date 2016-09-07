@@ -36,6 +36,12 @@
 
    path:文件路径（home/admin/jlogserver/logs/srsyslog-performance-%{+YYYY.MM.dd}.txt）必填
 
+   codec:默认是json_lines(可选值：line(可以自定义输出的属性和属性之间的分隔符)，json_lines（json格式的字符串格式输出）)
+   
+   format:自定义输出的格式（tenant_id|ip）
+   
+   split:自定义输出格式属性之间的分隔符
+
 #Stdout:
   标准输出
 
