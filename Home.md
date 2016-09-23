@@ -44,6 +44,8 @@
 
 #Stdout:
   标准输出
+  codec:line(默认值)
+  line,json_lines, java_lines三种值可以选择
 
   
   
