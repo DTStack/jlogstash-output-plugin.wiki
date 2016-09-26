@@ -32,7 +32,7 @@
 	 
     producerType:默认值 "sync" //sync,async 可选
 	 
-    compressionCodec: "none" //gzip,snappy,snappy,none
+    compressionCodec: "none" //gzip,snappy,lz4,none
 	 
     clientId 默认没有
 	
