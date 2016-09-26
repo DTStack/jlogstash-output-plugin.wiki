@@ -24,6 +24,22 @@
 
     brokerList:kafka集群地址，多个逗号隔开（12.24.36.128:9092,11.37.67.213:9092）
 
+    keySerializer: 默认值 kafka.serializer.StringEncoder 可以自定义
+	
+    valueSerializer:默认值 kafka.serializer.StringEncoder	 可以自定义
+	
+    partitionerClass:默认值 kafka.producer.DefaultPartitioner  可以自定义
+	 
+    producerType:默认值 "sync" //sync,async 可选
+	 
+    compressionCodec: "none" //gzip,snappy,snappy,none
+	 
+    clientId 默认没有
+	
+    batchNum 默认kafka自带的值
+	
+   requestRequiredAcks 默认值为1
+
 #Performance:
    interval:数据刷入文件的间隔时间，默认30秒
 
