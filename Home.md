@@ -17,6 +17,8 @@
     
       bulkSize:默认 15
 
+      consistency:false 数据一致性的开关，默认关闭；打开之后，在elasticsearch 集群不可用的情况下，数据会不断重试，不会再消费input数据，直到elasticsearch集群可用
+
 #Kafka:
     encoding:默认utf-8
     
