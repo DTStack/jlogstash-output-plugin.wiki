@@ -19,6 +19,28 @@
 
       consistency:false 数据一致性的开关，默认关闭；打开之后，在elasticsearch 集群不可用的情况下，数据会不断重试，不会再消费input数据，直到elasticsearch集群可用
 
+#Elasticsearch5:
+      index:索引(dtlog-%{tenant_id}-%{+YYYY.MM.dd}) 必填
+    
+      indexTimezone: 如果索引有时间，配置时区 默认 UTC
+
+      documentId:文档id
+    
+      documentType: 文档类型 默认 logs;
+    
+      cluster:集群名称
+    
+      hosts:ip地址，带的端口是tcp端口，数组结构（["172.16.1.185:9300","172.16.1.188:9300"]）必填
+    
+      sniff:默认true
+    
+      bulkActions: 默认 20000 
+    
+      bulkSize:默认 15
+
+      consistency:false 数据一致性的开关，默认关闭；打开之后，在elasticsearch 集群不可用的情况下，数据会不断重试，不会再消费input数据，直到elasticsearch集群可用
+
+
 #Kafka:
     encoding:默认utf-8
     
